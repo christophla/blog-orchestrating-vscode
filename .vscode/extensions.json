@@ -1,10 +1,9 @@
 {
-    "recommendations": [
-        "eamodio.gitlens",
-        "eamodio.gitlens",
-        "editorconfig.editorconfig",
-        "ms-vscode.csharp",
-        "pflannery.vscode-versionlens",
-        "robertohuertasm.vscode-icons"
-    ]
+  "recommendations": [
+    "eamodio.gitlens",
+    "editorconfig.editorconfig",
+    "ms-vscode.csharp",
+    "legalfina.npm-version-lens",
+    "robertohuertasm.vscode-icons"
+  ]
 }
